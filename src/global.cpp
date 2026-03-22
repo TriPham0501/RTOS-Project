@@ -6,7 +6,7 @@ float glob_neo_status = 1;
 
 String WIFI_SSID;
 String WIFI_PASS;
-String CORE_IOT_TOKEN = "9ii1qy64lps09t1ymy53";
+String CORE_IOT_TOKEN = "cGkXAEpUzmTFsfXzu6Zl";
 String CORE_IOT_SERVER = "app.coreiot.io";
 String CORE_IOT_PORT = "1883";
 
